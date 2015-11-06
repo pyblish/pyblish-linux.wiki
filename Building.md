@@ -21,6 +21,9 @@ Pyblish is a framework written in and for Python 2.7, as such you will need Pyth
 You are expected to handle the installation and configuration of Python and Git, but PyQt can easily get complex so here's a quick starter for how to go about it on Ubuntu 14.04.
 
 ```bash
+# Dependencies
+sudo apt-get install build-essential python-dev -y
+
 # Prepare build directory
 mkdir pyqt
 cd pyqt
