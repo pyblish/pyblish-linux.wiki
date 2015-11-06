@@ -7,6 +7,8 @@ This guide will cover building the Pyblish prerequisites on Ubuntu 14.04, other 
 
 ### Building
 
+> Unfinsihed, check the date at the top and come back later if (unless it's been several months, in which case remind @mottosso).
+
 Pyblish is a framework written in and for Python 2.7 and PyQt5, so we'll need to get a hold of these for the current platform.
 
 ```bash
