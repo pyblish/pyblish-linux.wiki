@@ -4,5 +4,5 @@
 
 Head over to the cross-platform distribution while waiting, or let us know in the chat that you're interested in helping out with a distribution for your platform.
 
-- [Pyblish X](https://github.com/pyblish/pyblish-x/wiki)
+- [Pyblish X](https://github.com/pyblish/pyblish-x/wiki/Installation)
 - [Chat](https://gitter.im/pyblish/pyblish)
