@@ -5,48 +5,80 @@ This guide will cover building the Pyblish prerequisites on Ubuntu 14.04, other 
 <br>
 
 
-### Building
+### 1. Installing the prerequisites
 
-> Unfinsihed, check the date at the top and come back later if (unless it's been several months, in which case remind @mottosso).
+Pyblish is a framework written in and for Python 2.7 and PyQt5, so we'll need to get a hold of these for your platform.
 
-Pyblish is a framework written in and for Python 2.7 and PyQt5, so we'll need to get a hold of these for the current platform.
+<br>
+
+##### 1.1. The short way
+
+Run [this][1] in your shell.
+
+```bash
+curl -L https://gist.github.com/mottosso/f9242dc908986b1447d9/raw/a77156687935b858f8afcca53b9a0bb5bba96fdf/install.sh | bash
+```
+
+[1]: https://gist.github.com/mottosso/f9242dc908986b1447d9/raw/a77156687935b858f8afcca53b9a0bb5bba96fdf/install.sh
+
+<br>
+
+##### 1.2. The long way
+
+This method is identical, but can be helpful if any of the steps fail or if you are curious about what exactly it is you are meant to run on your machine.
 
 ```bash
 # Dependencies
-sudo apt-get update
-sudo apt-get install git build-essential python-dev -y
-
-# Prepare build directory
-mkdir pyqt
-cd pyqt
-
-# Install Qt
-sudo apt-add-repository ppa:beineri/opt-qt542-trusty -y
-sudo apt-get update
-sudo apt-get install wget qt-latest -y
+sudo apt-add-repository ppa:beineri/opt-qt542-trusty -y && \
+    sudo apt-get update && \
+    sudo apt-get install \
+        git \
+        libgl1-mesa-dev \
+        build-essential \
+        python-dev \
+        wget \
+        qt-latest -y
 
 # Setup the environment for Qt, and add it to startup
-. /opt/qt54/bin/qt54-env.sh
-echo . /opt/qt54/bin/qt54-env.sh >> ~/.profile
+. /opt/qt54/bin/qt54-env.sh && \
+    echo . /opt/qt54/bin/qt54-env.sh >> ~/.profile
 
 # Build PyQt
-wget https://github.com/pyqt/python-qt5/releases/download/0.2.0/sip-4.17.tar.gz
-wget https://github.com/pyqt/python-qt5/releases/download/0.2.0/PyQt-gpl-5.4.1.tar.gz
-tar -xf sip-4.17.tar.gz
-tar -xf PyQt-gpl-5.4.1.tar.gz
+SIP=https://github.com/pyqt/python-qt5/releases/download/0.2.0/sip-4.17.tar.gz
+PYQT=https://github.com/pyqt/python-qt5/releases/download/0.2.0/PyQt-gpl-5.4.1.tar.gz
 
-cd sip-4.17
-python configure.py
-make
-sudo make install
+mkdir pyqt && \
+    cd pyqt && \
+    wget $SIP && wget $PYQT && \
+    tar -xf sip-4.17.tar.gz && \
+    tar -xf PyQt-gpl-5.4.1.tar.gz
 
-cd ../PyQt-gpl-5.4.1
-python configure.py --confirm-license
-make
-sudo make install
+cd sip-4.17 && \
+    python configure.py && \
+    make && \
+    sudo make install && \
+    cd ..
 
-# Cleanup
-cd ..
+cd PyQt-gpl-5.4.1 && \
+    python configure.py --confirm-license && \
+    make && \
+    sudo make install && \
+    cd ..
 ```
 
+<br>
+
+##### 1.3. Test
+
+To make sure it all went as it should have, try this in your `python` interpreter.
+
+```python
+import sys
+from PyQt5 import QtWidgets
+app = QtWidgets.QApplication(sys.argv)
+button = QtWidgets.QPushButton("Hello")
+button.setFixedSize(400, 400)
+button.show()
+app.exec_()
+```
 - Next: [[Installation]]
