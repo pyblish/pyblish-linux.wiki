@@ -35,7 +35,7 @@ python -m pyblish_tray
 The above command is designed to run at start-up of any machine meant to run Pyblish.
 
 ```bash
-echo python -m pyblish_tray >> ~/.bashrc
+echo python -m pyblish_tray >> ~/.profile
 ```
 
 <br>
