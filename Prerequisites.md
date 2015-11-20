@@ -68,7 +68,7 @@ cd PyQt-gpl-5.4.1 && \
 
 <br>
 
-##### 1.3. Test
+### 2. Test
 
 To make sure it all went as it should have, try this in your `python` interpreter.
 
