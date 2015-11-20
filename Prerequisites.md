@@ -13,6 +13,7 @@ Pyblish is a framework written in and for Python 2.7 and PyQt5, so we'll need to
 
 ```bash
 # Dependencies
+sudo apt-get update
 sudo apt-get install git build-essential python-dev -y
 
 # Prepare build directory
