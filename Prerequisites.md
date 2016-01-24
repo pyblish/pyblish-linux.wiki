@@ -29,9 +29,10 @@ This method is identical, but can be helpful if any of the steps fail or if you 
 
 ```bash
 # Dependencies
-sudo apt-add-repository ppa:beineri/opt-qt542-trusty -y && \
-    sudo apt-get update && \
-    sudo apt-get install \
+sudo apt-get update && apt-get install -y software-properties-common && \
+     apt-add-repository ppa:beineri/opt-qt542-trusty -y && \
+     sudo apt-get update && \
+     sudo apt-get install \
         git \
         libgl1-mesa-dev \
         build-essential \
