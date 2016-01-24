@@ -44,14 +44,14 @@ sudo apt-add-repository ppa:beineri/opt-qt551-trusty -y && \
     echo . /opt/qt55/bin/qt55-env.sh >> ~/.profile
 
 # Build PyQt
-SIP=https://github.com/pyqt/python-qt5/releases/download/0.2.0/sip-4.17.tar.gz
-PYQT=https://github.com/pyqt/python-qt5/releases/download/0.2.0/PyQt-gpl-5.4.1.tar.gz
+SIP=http://sourceforge.net/projects/pyqt/files/sip/sip-4.17/sip-4.17.tar.gz
+PYQT=http://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.5.1/PyQt-gpl-5.5.1.tar.gz
 
 mkdir pyqt && \
     cd pyqt && \
     wget $SIP && wget $PYQT && \
     tar -xf sip-4.17.tar.gz && \
-    tar -xf PyQt-gpl-5.4.1.tar.gz
+    tar -xf PyQt-gpl-5.5.1.tar.gz
 
 cd sip-4.17 && \
     python configure.py && \
@@ -59,7 +59,7 @@ cd sip-4.17 && \
     sudo make install && \
     cd ..
 
-cd PyQt-gpl-5.4.1 && \
+cd PyQt-gpl-5.5.1 && \
     python configure.py --confirm-license && \
     make && \
     sudo make install && \
