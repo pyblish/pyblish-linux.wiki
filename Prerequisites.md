@@ -16,7 +16,7 @@ Pyblish is a framework written in and for Python 2.7 and PyQt5, so we'll need to
 Run [this][1] in your shell.
 
 ```bash
-curl -L https://gist.github.com/mottosso/f9242dc908986b1447d9/raw/037f44c22a79d80f3420ab62abb42ffd2ef1d773/install.sh | bash
+curl -L https://gist.githubusercontent.com/mottosso/f9242dc908986b1447d9/raw/54146d21d116f2dd5d7b7eff1526c0c7ad52f03d/install.sh | bash
 ```
 
 [1]: https://gist.github.com/mottosso/f9242dc908986b1447d9
