@@ -29,7 +29,7 @@ This method is identical, but can be helpful if any of the steps fail or if you 
 
 ```bash
 # Dependencies
-sudo apt-add-repository ppa:beineri/opt-qt542-trusty -y && \
+sudo apt-add-repository ppa:beineri/opt-qt551-trusty -y && \
      sudo apt-get update && \
      sudo apt-get install \
         git \
@@ -40,8 +40,8 @@ sudo apt-add-repository ppa:beineri/opt-qt542-trusty -y && \
         qt-latest -y
 
 # Setup the environment for Qt, and add it to startup
-. /opt/qt54/bin/qt54-env.sh && \
-    echo . /opt/qt54/bin/qt54-env.sh >> ~/.profile
+. /opt/qt55/bin/qt55-env.sh && \
+    echo . /opt/qt55/bin/qt55-env.sh >> ~/.profile
 
 # Build PyQt
 SIP=https://github.com/pyqt/python-qt5/releases/download/0.2.0/sip-4.17.tar.gz
