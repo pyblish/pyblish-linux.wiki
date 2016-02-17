@@ -35,7 +35,7 @@ python -m pyblish_tray
 The above command is designed to run at start-up of any machine meant to run Pyblish.
 
 ```bash
-echo export PYTHONPATH=$PWD/pyblish-x/pythonpath:\$PYTHONPATH >> ~/.profile
+echo export PYTHONPATH=$PWD/pyblish/pythonpath:\$PYTHONPATH >> ~/.profile
 echo python -m pyblish_tray >> ~/.profile
 ```
 
