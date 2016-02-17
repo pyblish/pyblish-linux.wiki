@@ -14,8 +14,8 @@ For help with building and installing these, see [[Prerequisites]].
 Installation is done by cloning the cross-platform distribution of Pyblish and appending it to your path.
 
 ```bash
-git clone https://github.com/pyblish/pyblish-x.git --recursive
-export PYTHONPATH=$PWD/pyblish-x/pythonpath:$PYTHONPATH
+git clone https://github.com/pyblish/pyblish.git --recursive
+export PYTHONPATH=$PWD/pyblish/pythonpath:$PYTHONPATH
 ```
 
 <br>
