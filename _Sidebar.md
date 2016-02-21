@@ -3,5 +3,5 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **Table of contents**
 
 - [[Home]]
-- [[Installation]]
 - [[Prerequisites]]
+- [[Installation]]
