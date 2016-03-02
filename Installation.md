@@ -1,7 +1,7 @@
 Before installing Pyblish, make sure you have the prerequisites.
 
 - Git
-- Python 2.x
+- Python 2.7
 - PyQt5.4+
 
 For help with building and installing these, see [[Prerequisites]].
